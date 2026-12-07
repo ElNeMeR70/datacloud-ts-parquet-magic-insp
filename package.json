@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-parquet-magic-insp",
+  "version": "1.0.0",
+  "description": "Verifies Apache Parquet `PAR1` header/footer magic bytes in binary buffers.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
